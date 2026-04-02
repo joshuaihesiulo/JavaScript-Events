@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <textarea type="text" id="nameInput" placeholder="Enter your name" class="w-[400px]"></textarea>
+<p id="display"></p>
+
+<script>
+  const input = document.getElementById("nameInput");
+  const display = document.getElementById("display");
+
+  input.addEventListener("input", function (event) {
+    display.textContent = "Character Counter => " + event.target.value.length;
+  });
+</script>
+</body>
+</html>
+
