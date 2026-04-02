@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 h-screen flex items-center justify-center">
+
+  <!-- Simple Form Structure -->
+  <form id="nameForm" class="bg-white p-8 rounded-lg shadow-md w-80">
+    <label for="userName" class="block text-sm font-medium text-gray-700 mb-2">Enter your name:</label>
+    
+    <input 
+      type="text" 
+      id="userName" 
+      placeholder="e.g. John Doe"
+      class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 mb-4"
+    >
+
+    <button 
+      type="submit" 
+      class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 transition"
+    >
+      Submit
+    </button>
+  </form>
+
+  <script>
+    const nameForm = document.getElementById('nameForm');
+    const nameInput = document.getElementById('userName');
+
+    nameForm.addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      const nameValue = nameInput.value.trim();
+
+      if (nameValue === "") {
+        alert("Please enter a name!");
+      } else {
+        alert("Success! Hello, " + nameValue);
+      }
+    });
+  </script>
+
+</body>
+</html>
